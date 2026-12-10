@@ -1,8 +1,11 @@
-name:Firstworkflow
-on:workflow_dispatch
+name: First workflow
+
+on:
+  workflow_dispatch:
+
 jobs:
-  firstjobs:I
-    run-on : ubuntu-latest
+  firstjob:
+    runs-on: ubuntu-latest
     steps:
-      -name: HGA
-       run: echo"nice"
+      - name: HGA
+        run: echo "nice"
