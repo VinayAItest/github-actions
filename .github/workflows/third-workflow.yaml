@@ -12,4 +12,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Third step 2
-        run: exit 1
+        run: exit 0
