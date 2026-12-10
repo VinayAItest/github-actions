@@ -1,6 +1,10 @@
 name: job-test
 on:
-  workflow_dispatch:
+  workflow_run:
+    workflows: [thirdworkflow]
+    types:
+        - completed
+    
 jobs:
   validate-file:
     runs-on: ubuntu-latest
