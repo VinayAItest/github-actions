@@ -9,8 +9,6 @@ jobs:
     steps:
       - name: HGA
         run: echo "nice"
-  firstjob:
-    runs-on: ubuntu-latest
     steps:
       - name: BWF
         run: echo "best"
