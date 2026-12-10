@@ -1,14 +1,14 @@
 name: thirdworkflow
 on:
-    push:
+  push:
 jobs:
-    thirdjob:
-        runs-on: ubuntu-latest
-        steps:
-            - name: Third step
-              run: echo "Third workflow executed!"
-     thirdjob2:
-        runs-on: ubuntu-latest
-        steps:
-            - name: Third step 2
-              run: echo "Third workflow executed again!"         
+  thirdjob:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Third step
+        run: echo "Third workflow executed!"
+  thirdjob2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Third step 2
+        run: echo "Third workflow executed again!"
