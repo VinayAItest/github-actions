@@ -12,6 +12,7 @@ jobs:
         run: test -f script.js
 
   validate-code:
+    needs: [validate-file]
     runs-on: ubuntu-latest
     steps:
       - name: validate html code.
