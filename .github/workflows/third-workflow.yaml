@@ -1,6 +1,6 @@
 name: thirdworkflow
 on:
-  push:
+    workflow_dispatch:
 jobs:
   thirdjob:
     runs-on: ubuntu-latest
