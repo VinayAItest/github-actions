@@ -9,5 +9,3 @@ jobs:
     steps:
       - name: HGA
         run: echo "nice"
-      - name: BWF
-        run: echo "best"
